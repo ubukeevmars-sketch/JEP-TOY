@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина | ЖЕП-ТОЙ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="products.js" defer></script>
+    <script src="cart.js" defer></script>
+    <script src="cart-page.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">ЖЕП<span>-ТОЙ</span></a>
+        <nav class="nav">
+            <a href="index.html">Башкы бет</a>
+            <a href="products.html">Меню</a>
+            <a href="about.html">Биз жөнүндө</a>
+            <a href="contact.html">Байланыш</a>
+        </nav>
+        <a href="cart.html" class="cart-link">🛒 Корзина <span id="cartCount">0</span></a>
+    </header>
+
+    <section class="page-banner">
+        <h1>Менин корзинам</h1>
+        <p>Тандаган тамактарың ушул жерде</p>
+    </section>
+
+    <main class="section">
+        <div class="cart-list" id="cartItems"></div>
+
+        <div class="summary" id="cartSummary">
+            <h2>Заказдын эсеби</h2>
+            <div class="summary-total">
+                <span>Жалпы сумма:</span>
+                <span class="price" id="cartTotal">0 сом</span>
+            </div>
+            <a href="checkout.html" class="btn">ЗАКАЗ БЕРҮҮ →</a>
+            <a href="products.html" class="btn" style="background:#222;margin-left:8px">МЕНЮГА КАЙТУУ</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">ЖЕП<span>-ТОЙ</span></a>
+        <p>Байланыш: 0557 280 212</p>
+        <small>© 2026 ЖЕП-ТОЙ</small>
+    </footer>
+
+</body>
+
+</html>

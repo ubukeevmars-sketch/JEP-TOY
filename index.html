@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЖЕП-ТОЙ | Даамдуу тамактар</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="products.js" defer></script>
+    <script src="cart.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">ЖЕП<span>-ТОЙ</span></a>
+
+        <nav class="nav">
+            <a class="active" href="index.html">Башкы бет</a>
+            <a href="products.html">Меню</a>
+            <a href="about.html">Биз жөнүндө</a>
+            <a href="contact.html">Байланыш</a>
+        </nav>
+
+        <a href="cart.html" class="cart-link">
+            🛒 Корзина <span id="cartCount">0</span>
+        </a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">ДААМДУУ • САПАТТУУ • ТЕЗ</p>
+                <h1>ЖЕП-ТОЙ —<br><span>Даамдын дүйнөсү!</span></h1>
+                <p>Сүйүктүү тамактарыңды танда. Биз даамдуу тамактарды даярдайбыз!</p>
+                <a href="products.html" class="btn">МЕНЮНУ КӨРҮҮ →</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900" alt="Даамдуу бургер">
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <p class="eyebrow">БИЗДИН МЕНЮ</p>
+                <h2>Категориялар</h2>
+                <p>Өзүңө жаккан тамакты танда</p>
+            </div>
+
+            <div class="category-grid">
+                <a href="products.html?category=Бургерлер" class="category-card">
+                    <span>🍔</span>
+                    <h3>Бургерлер</h3>
+                </a>
+                <a href="products.html?category=Пицца" class="category-card">
+                    <span>🍕</span>
+                    <h3>Пицца</h3>
+                </a>
+                <a href="products.html?category=Донерлер" class="category-card">
+                    <span>🌯</span>
+                    <h3>Донерлер</h3>
+                </a>
+                <a href="products.html?category=Суусундуктар" class="category-card">
+                    <span>🥤</span>
+                    <h3>Суусундуктар</h3>
+                </a>
+                <a href="products.html?category=Кыргыз тамактары" class="category-card">
+                    <span>🍲</span>
+                    <h3>Кыргыз тамактары</h3>
+                </a>
+                <a href="products.html?category=Десерттер" class="category-card">
+                    <span>🍰</span>
+                    <h3>Десерттер</h3>
+                </a>
+                <a href="products.html?category=Кофе" class="category-card">
+                    <span>☕</span>
+                    <h3>Кофе</h3>
+                </a>
+                <a href="products.html?category=Башка тамактар" class="category-card">
+                    <span>🍜</span>
+                    <h3>Башка тамактар</h3>
+                </a>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <p class="eyebrow">ДААМЫН СЕЗ</p>
+                <h2>Популярдуу тамактар</h2>
+            </div>
+            <div class="product-grid" id="featuredProducts"></div>
+            <div class="center">
+                <a href="products.html" class="btn">БАРДЫК ТАМАКТАР →</a>
+            </div>
+        </section>
+
+        <section class="promo">
+            <div>
+                <p class="eyebrow">ЖЕП-ТОЙГА КОШ КЕЛИҢИЗ!</p>
+                <h2>Даамдуу тамак — жакшы маанай!</h2>
+                <p>Заказыңды тандап, корзинага кошуп, бизге жөнөт.</p>
+            </div>
+            <a href="products.html" class="btn">АЗЫР ЗАКАЗ БЕРҮҮ</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">ЖЕП<span>-ТОЙ</span></a>
+        <p>Даамдуу тамактар дүйнөсү.</p>
+        <p>Байланыш: <a href="tel:0557280212">0557 280 212</a></p>
+        <small>© 2026 ЖЕП-ТОЙ. Бардык укуктар корголгон.</small>
+    </footer>
+
+</body>
+
+</html>

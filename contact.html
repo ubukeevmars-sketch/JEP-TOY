@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Байланыш | ЖЕП-ТОЙ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="cart.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">ЖЕП<span>-ТОЙ</span></a>
+        <nav class="nav">
+            <a href="index.html">Башкы бет</a>
+            <a href="products.html">Меню</a>
+            <a href="about.html">Биз жөнүндө</a>
+            <a class="active" href="contact.html">Байланыш</a>
+        </nav>
+        <a href="cart.html" class="cart-link">🛒 Корзина <span id="cartCount">0</span></a>
+    </header>
+
+    <section class="page-banner">
+        <p class="eyebrow">БИЗ МЕНЕН БАЙЛАНЫШ</p>
+        <h1>Байланыш</h1>
+        <p>Суроолоруң болсо, бизге кайрыл!</p>
+    </section>
+
+    <main class="section">
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>📞 Телефон</h2>
+                <p>0557 280 212</p>
+                <a class="btn" href="tel:0557280212" style="margin-top:15px">ЧАЛУУ</a>
+            </div>
+
+            <div class="info-card">
+                <h2>💬 WhatsApp</h2>
+                <p>Бизге WhatsApp аркылуу жаз.</p>
+                <a class="btn" href="https://wa.me/996557280212" target="_blank" rel="noopener"
+                    style="margin-top:15px">WHATSAPP АЧУУ</a>
+            </div>
+
+            <div class="info-card">
+                <h2>📍 Дарек</h2>
+                <p>Бишкек шаары, Кыргызстан</p>
+                <p>Так дарек заказды кабыл алууда такталат.</p>
+            </div>
+
+            <div class="info-card">
+                <h2>🕒 Иштөө убактысы</h2>
+                <p>Күн сайын: 10:00 – 22:00</p>
+                <p>Заказдарды WhatsApp аркылуу жөнөтсөң болот.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">ЖЕП<span>-ТОЙ</span></a>
+        <p>Байланыш: 0557 280 212</p>
+        <small>© 2026 ЖЕП-ТОЙ</small>
+    </footer>
+
+</body>
+
+</html>
+
+<div id="checkoutItems"></div>
+
+<div id="checkoutItems"></div>
+
+<div style="text-align:center;margin-top:25px">
+    <h3>Заказ маалыматынын QR коду</h3>
+    <p style="font-size:13px;color:#777;margin:10px 0">
+        QR кодду сканерлегенде заказдын суммасы жана маалыматы көрүнөт.
+    </p>
+    <img id="orderQR" alt="Заказдын QR коду" style="width:190px;height:190px;object-fit:contain">
+</div>
